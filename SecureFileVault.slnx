@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CryptoEngine/CryptoEngine.vcxproj" Id="e357a7d8-1714-4821-a888-2d8e4c428ddc" />
+  <Project Path="SecureFileVault.UI/SecureFileVault.UI.csproj" />
+</Solution>
