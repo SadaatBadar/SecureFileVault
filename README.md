@@ -17,6 +17,3 @@ A Windows desktop application that securely encrypts and decrypts files using a 
 
 ## How It Works
 The WinForms UI calls a native C++ DLL using P/Invoke to perform AES encryption and decryption on files.
-
-## Screenshots
-_(Add screenshots here)_
